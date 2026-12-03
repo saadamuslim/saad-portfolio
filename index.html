@@ -157,6 +157,12 @@ h2{font-family:var(--display);font-weight:800;font-size:clamp(34px,4.6vw,60px);l
 .vcard .meta{padding:16px 18px 18px}
 .vcard .meta b{display:block;font-weight:600;font-size:16px}
 .vcard .meta span{font-size:13px;color:var(--muted)}
+.series{grid-column:1/-1;border:1px solid var(--line);border-radius:20px;background:var(--surface2);padding:26px;display:grid;gap:22px}
+.series-head .tag{display:inline-block;font-family:var(--mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase;border:1px solid rgba(245,165,36,.5);color:var(--accent);padding:6px 12px;border-radius:999px;margin-bottom:14px}
+.series-head b{display:block;font-family:var(--display);font-size:28px;line-height:1.1;margin-bottom:8px}
+.series-head p{font-size:14px;color:var(--muted);max-width:640px}
+.series-eps{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+@media (max-width:600px){.series{padding:16px}.series-eps{grid-template-columns:1fr}}
 .reels .vcard .meta{position:absolute;bottom:0;left:0;right:0;z-index:2;padding:16px}
 .reels .vcard .thumb::after{background:linear-gradient(to top,rgba(0,0,0,.92) 0%,rgba(0,0,0,.35) 45%,transparent 70%)}
 .rtitle{font-family:var(--display);font-weight:800!important;font-size:21px!important;line-height:1.05;text-transform:uppercase;color:#fff;letter-spacing:-.01em}
@@ -516,6 +522,13 @@ h2.split.in{clip-path:inset(0 0 0 0)}
 
     <div class="sublabel rv">Long-form</div>
     <div class="grid3 rv">
+      <div class="series">
+        <div class="series-head"><span class="tag">New · Documentary series</span><b>Winds of Change '25</b><p>Youth Club's Winds of Change tour, documented city by city across Pakistan. Planned, shot and edited by me.</p></div>
+        <div class="series-eps">
+          <button class="vcard" data-yt="MFt18ZmlQ8U"><div class="thumb"><img loading="lazy" onerror="this.style.visibility='hidden'" src="https://i.ytimg.com/vi/MFt18ZmlQ8U/maxresdefault.jpg" alt="Winds of Change '25, Episode 1"><span class="pbtn"></span></div><div class="meta"><b>Ep. 1 · The Winds Are Back!</b><span>9 cities across Punjab, Islamabad to Bahawalpur · 16 min</span></div></button>
+          <button class="vcard" data-yt="hak8F8k5orU"><div class="thumb"><img loading="lazy" onerror="this.style.visibility='hidden'" src="https://i.ytimg.com/vi/hak8F8k5orU/maxresdefault.jpg" alt="Winds of Change '25, Episode 2"><span class="pbtn"></span></div><div class="meta"><b>Ep. 2 · Winds Come to North!</b><span>The tour heads north, Islamabad to Peshawar · 10 min</span></div></button>
+        </div>
+      </div>
       <button class="vcard" data-yt="jvB-x1EIyJU"><div class="thumb"><img loading="lazy" onerror="this.style.visibility='hidden'" src="https://i.ytimg.com/vi/jvB-x1EIyJU/hqdefault.jpg" alt="Documentary"><span class="pbtn"></span></div><div class="meta"><b>Documentary</b><span>Shot &amp; edited · Youth Club</span></div></button>
       <button class="vcard" data-yt="Plnhjc5MWcs"><div class="thumb"><img loading="lazy" onerror="this.style.visibility='hidden'" src="https://i.ytimg.com/vi/Plnhjc5MWcs/hqdefault.jpg" alt="Instructor intro film"><span class="pbtn"></span></div><div class="meta"><b>Instructor intro film</b><span>Tuaha ibn Jalil</span></div></button>
       <button class="vcard" data-yt="NEtmhOLtYqA"><div class="thumb"><img loading="lazy" onerror="this.style.visibility='hidden'" src="https://i.ytimg.com/vi/NEtmhOLtYqA/hqdefault.jpg" alt="Full podcast"><span class="pbtn"></span></div><div class="meta"><b>Full podcast</b><span>Tuaha ibn Jalil</span></div></button>
@@ -524,9 +537,8 @@ h2.split.in{clip-path:inset(0 0 0 0)}
       <button class="vcard" data-yt="6aHWe5lXYwk"><div class="thumb"><img loading="lazy" onerror="this.style.visibility='hidden'" src="https://i.ytimg.com/vi/6aHWe5lXYwk/hqdefault.jpg" alt="Promo"><span class="pbtn"></span></div><div class="meta"><b>Promo</b><span>Promotional film</span></div></button>
     </div>
 
-    <div class="soon rv">
+    <div class="soon rv" style="grid-template-columns:auto 1fr">
       <span class="pill">In post-production</span>
-      <div><b>Winds of Change Tour</b><p>Documentary coverage of a tour across Pakistan's major cities, with multiple speakers. Led the coverage team.</p></div>
       <div><b>A new documentary</b><p>Shot and edited by me. Releasing soon, in sha Allah.</p></div>
     </div>
   </div>
